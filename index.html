@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Renacidos FC | Elite 8 de Mayo 🌌⚽</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --neon-blue: #00d4ff;
+            --deep-dark: #020205;
+            --gold: #ffcc00;
+            --glass: rgba(255, 255, 255, 0.05);
+            --shadow-pro: 0 20px 40px rgba(0,0,0,0.8);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Poppins', sans-serif; }
+
+        body {
+            background: var(--deep-dark);
+            background: linear-gradient(180deg, #050510 0%, #000 100%);
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        /* EFECTO ESTRELLAS FONDO */
+        .stars {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: url('https://www.transparenttextures.com/patterns/stardust.png');
+            z-index: -1; opacity: 0.4;
+        }
+
+        /* HEADER IMPACTANTE */
+        header {
+            padding: 100px 20px;
+            text-align: center;
+            background: linear-gradient(to bottom, rgba(0, 212, 255, 0.1), transparent);
+            border-bottom: 2px solid var(--neon-blue);
+            box-shadow: 0 10px 50px rgba(0, 212, 255, 0.2);
+        }
+
+        .logo-box i { font-size: 5em; color: var(--gold); text-shadow: 0 0 30px var(--gold); }
+        h1 { font-size: 3em; letter-spacing: 4px; font-weight: 900; margin-top: 15px; text-transform: uppercase; }
+        .tagline { color: var(--neon-blue); font-weight: 600; font-size: 1.1em; letter-spacing: 2px; }
+
+        .content { padding: 40px 15px; max-width: 600px; margin: auto; }
+
+        /* TARJETAS CON SOMBRAS PRO */
+        .card {
+            background: var(--glass);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 20px;
+            padding: 40px 30px;
+            margin-bottom: 50px;
+            backdrop-filter: blur(15px);
+            box-shadow: var(--shadow-pro);
+            transition: 0.4s;
+        }
+
+        .card:hover { border-color: var(--neon-blue); transform: translateY(-5px); }
+
+        h2 { color: var(--neon-blue); font-size: 1.6em; margin-bottom: 25px; display: flex; align-items: center; gap: 15px; text-transform: uppercase; }
+        p { line-height: 1.9; color: #ccc; font-size: 1.05em; text-align: justify; }
+
+        /* ICONOS GRANDES */
+        .feature-grid { display: grid; gap: 20px; margin-top: 30px; }
+        .feat-item {
+            background: rgba(0,0,0,0.4);
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            border-bottom: 3px solid var(--gold);
+        }
+        .feat-item i { font-size: 3em; color: var(--gold); margin-bottom: 15px; }
+        .feat-item h3 { margin-bottom: 5px; font-size: 1.3em; }
+
+        /* TABLA DE POSICIONES */
+        .table-pos { width: 100%; border-spacing: 0 10px; margin-top: 20px; }
+        .table-pos tr { background: rgba(255,255,255,0.03); }
+        .table-pos td { padding: 20px; border-radius: 10px 0 0 10px; }
+        .table-pos td:last-child { border-radius: 0 10px 10px 0; text-align: right; font-weight: bold; }
+
+        /* BOTONES DE ACCIÓN */
+        .btn {
+            display: flex; align-items: center; justify-content: center; gap: 15px;
+            padding: 25px; border-radius: 50px; text-decoration: none;
+            font-weight: 800; text-transform: uppercase; margin-top: 30px;
+            color: #fff; font-size: 1.1em; transition: 0.3s;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        .btn-maps { background: linear-gradient(45deg, #4285F4, #34A853); }
+        .btn-wa { background: linear-gradient(45deg, #25D366, #128C7E); }
+
+        footer {
+            padding: 80px 20px; text-align: center;
+            background: #000; border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        .footer-logo { font-size: 1.8em; font-weight: 900; color: var(--gold); }
+    </style>
+</head>
+<body>
+
+    <div class="stars"></div>
+
+    <header>
+        <div class="logo-box"><i class="fas fa-futbol"></i></div>
+        <h1>RENACIDOS FC</h1>
+        <p class="tagline">FORJANDO LEYENDAS | 8 DE MAYO</p>
+    </header>
+
+    <div class="content">
+
+        <div class="card">
+            <h2><i class="fas fa-history"></i> Nuestra Historia</h2>
+            <p>Nacidos de la pasión pura por el fútbol en Caaguazú. Renacidos FC representa el espíritu de lucha y la garra de cada joven talento de nuestra zona. No somos solo un club, somos el futuro del deporte rey.</p>
+        </div>
+
+        <div class="card">
+            <h2><i class="fas fa-star"></i> ADN de Campeones</h2>
+            <div class="feature-grid">
+                <div class="feat-item">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Neymar Jr.</h3>
+                    <p style="text-align:center; font-size:0.8em; color:var(--gold)">ESTILO & JUEGO</p>
+                </div>
+                <div class="feat-item">
+                    <i class="fas fa-magic"></i>
+                    <h3>Ronaldinho</h3>
+                    <p style="text-align:center; font-size:0.8em; color:var(--gold)">MAGIA PURA</p>
+                </div>
+                <div class="feat-item">
+                    <i class="fas fa-gem"></i>
+                    <h3>Kaká</h3>
+                    <p style="text-align:center; font-size:0.8em; color:var(--gold)">CLASE MUNDIAL</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2><i class="fas fa-medal"></i> Tabla de Liga</h2>
+            <table class="table-pos">
+                <tr style="border-left: 4px solid var(--gold); background: rgba(255, 204, 0, 0.1);">
+                    <td>1. RENACIDOS FC</td><td>12 PTS</td>
+                </tr>
+                <tr><td>2. INDUSTRIAL 1</td><td>09 PTS</td></tr>
+                <tr><td>3. CENTRAL FC</td><td>07 PTS</td></tr>
+                <tr><td>4. METEOROS FC</td><td>06 PTS</td></tr>
+            </table>
+        </div>
+
+        <div class="card" style="border-left: 5px solid #34A853;">
+            <h2><i class="fas fa-map-marked-alt"></i> Sede Oficial</h2>
+            <p>Nuestros entrenamientos y partidos oficiales se llevan a cabo exclusivamente en la **Cancha 8 de Mayo**. Un recinto sagrado para el club, ubicado en el corazón del sector 8 de Mayo, bajando desde la zona de Tecnocentro.</p>
+            
+            <a href="https://www.google.com/maps/search/?api=1&query=GXVQ%2BWW8%2CCaaguazú" target="_blank" class="btn btn-maps">
+                <i class="fas fa-location-arrow"></i> IR A CANCHA 8 DE MAYO
+            </a>
+        </div>
+
+        <div class="card">
+            <h2><i class="fas fa-users"></i> Formá Parte</h2>
+            <p>Buscamos jugadores con compromiso, disciplina y amor por la camiseta. Uníte al equipo más grande de la zona.</p>
+            <a href="https://wa.me/595984596034" target="_blank" class="btn btn-wa">
+                <i class="fab fa-whatsapp"></i> CONTACTAR POR WHATSAPP
+            </a>
+        </div>
+
+    </div>
+
+    <footer>
+        <div class="footer-logo">RENACIDOS FC</div>
+        <p style="opacity: 0.5; font-size: 0.8em; margin-top: 10px;">SEDE CANCHA 8 DE MAYO - CAAGUAZÚ</p>
+        <p style="color: var(--neon-blue); font-weight: bold; margin-top: 20px;">PROYECTO 2026</p>
+    </footer>
+
+</body>
+                                                                                                       </html>
+                                                                                                       
